@@ -6,8 +6,6 @@ Most views are instance methods and belong to a class, but some views can be sta
 
 # Code Templates
 
-**UPDATE:** I wrote a [`View` class] (link to repo, pending) to make this process much easier than previous methodologies. Everything below has been updated accordingly.
-
 ## Instance Method View
 
 ### Code
@@ -82,7 +80,7 @@ The getter returns a View object (that is, an instance of `View`). This object i
 ### Footnotes
 1. The description of the `#view` getter should be short and indicate the returned type: `View`. Also provide a link to the virtual namespace called `Person.VIEW` (which serves solely to group the displays in the docs). In addition to documenting `Person#view`, you should also document the return value (the View object) as the `Person.VIEW` namespace. In this documentation, list each display with a short description for quick reference. Like a table of contents.
 2. Document each display thoroughly. The `@summary` should tell users how to call the display, and the `@description` should describe the markup returned. Also use the JSDoc tag `@function` to tell JSDoc it’s a function and that it’s a member of `Person.VIEW`.
-3. In the Person class, we pass `this` as the 2nd parameter to the new view. It uses this person as its data object. Inside each display function, `this` refers to the person (not the view itself). It’s all taken care of inside the [`View` class] (link to source, pending).
+3. In the Person class, we pass `this` as the 2nd parameter to the new view. It uses this person as its data object. Inside each display function, `this` refers to the person (not the view itself). It’s all taken care of inside the [`View` class](https://github.com/chharvey/extrajs-view/blob/v1.0.0/index.js#L55).
 4. When adding a display, you must provide a *named function*. This allows you to access the display later.
 
 ## Static Method View
