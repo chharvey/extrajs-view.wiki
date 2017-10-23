@@ -55,9 +55,9 @@ class Person {
        * @returns {string} HTML output
        */
       .addDisplay(function cap(capitalize) { // [#4]
-          return `<h1>${(capitalized) ? this.name.toUpperCase() : this.name}</h1>` // [#3]
-          // better:
-          // return `<h1 style="text-transform: ${(capitalize) ? 'uppercase' : 'normal'}">${this.name}</h1>`
+        return `<h1>${(capitalize) ? this.name.toUpperCase() : this.name}</h1>` // [#3]
+        // better:
+        // return `<h1 style="text-transform: ${(capitalize) ? 'uppercase' : 'normal'}">${this.name}</h1>`
       })
   }
 }
@@ -127,7 +127,7 @@ class Util {
        * @returns {string} HTML output
        */
       .addDisplay(function cap(capitalize) {
-        return `<h1>${(capitalized) ? this.name.toUpperCase() : this.name}</h1>` // [#5]
+        return `<h1>${(capitalize) ? this.name.toUpperCase() : this.name}</h1>` // [#5]
         // better:
         // return `<h1 style="text-transform: ${(capitalize) ? 'uppercase' : 'normal'}">${this.name}</h1>`
       })
