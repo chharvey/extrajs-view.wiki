@@ -10,8 +10,9 @@ let my_template = jsdom.JSDOM.fragment(`
 
 let my_component = new xjs.HTMLTemplateElement(my_template)
   .setRenderer(function (frag, data) {
-    frag.querySelector('a').href = data.url
-    frag.querySelector('a').textContent = data.text
+    new xjs.HTMLAnchorElement(frag.querySelector('a'))
+      .href(data.url)
+      .textContent(data.text)
   })
 
 let my_data = {
